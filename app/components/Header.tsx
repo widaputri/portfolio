@@ -57,9 +57,9 @@ export default function Header() {
     <aside className="portfolio-rail flex flex-col justify-between">
       <div>
         <div className="flex items-start justify-between gap-4">
-        <Link href="/#top" className="flex items-center gap-5" onClick={() => setOpen(false)}>
-          <Image src="/figma-assets/portfolio-mark.svg" alt="" width={80} height={80} className="h-20 w-20 max-[900px]:h-10 max-[900px]:w-10" />
-          <span className="mono-font text-4xl leading-[.9] max-[900px]:text-xl">Wida<br />Putri</span>
+        <Link href="/#top" className="portfolio-brand flex items-center" onClick={() => setOpen(false)}>
+          <Image src="/figma-assets/portfolio-mark.svg" alt="" width={80} height={80} className="portfolio-brand-mark" />
+          <span className="portfolio-brand-name mono-font">Wida<br />Putri</span>
         </Link>
         <button
           type="button"

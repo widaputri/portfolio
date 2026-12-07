@@ -50,7 +50,7 @@ export default function Resume() {
         <h2 className="mono-font flex items-center gap-4 text-5xl">My footprint <Image src="/figma-assets/paw.svg" alt="" width={30} height={30} /></h2>
         <Link href="https://ristek.link/ResumeWida" target="_blank" rel="noreferrer" className="mono-font text-xl underline">Full resume →</Link>
       </div>
-      <div className="resume-list flex flex-col gap-[3px]">
+      <div className="resume-list flex flex-col gap-16 max-[640px]:gap-12">
         {experiences.map((experience, index) => (
           <article key={experience.company} className={`resume-entry ${index === 0 ? 'resume-entry--first' : ''}`}>
             <div className="resume-meta flex flex-col gap-5">

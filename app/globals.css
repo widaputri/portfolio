@@ -87,6 +87,21 @@ html {
   background: #f1f1f5;
 }
 
+.portfolio-brand {
+  gap: 20px;
+}
+
+.portfolio-brand-mark {
+  width: 80px;
+  height: 80px;
+  flex: 0 0 80px;
+}
+
+.portfolio-brand-name {
+  font-size: 36px;
+  line-height: 0.9;
+}
+
 .portfolio-content {
   width: min(996px, calc(100vw - clamp(300px, 26.25vw, 378px) - 44px));
   margin-left: clamp(260px, 26.25vw, 378px);
@@ -251,9 +266,35 @@ html {
     min-height: 0;
   }
 
+  .portfolio-brand-mark {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+
+  .portfolio-brand-name {
+    font-size: 20px;
+  }
+
   .resume-entry {
     grid-template-columns: 180px minmax(0, 1fr);
     gap: 28px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1350px) {
+  .portfolio-brand {
+    gap: 12px;
+  }
+
+  .portfolio-brand-mark {
+    width: 52px;
+    height: 52px;
+    flex-basis: 52px;
+  }
+
+  .portfolio-brand-name {
+    font-size: 24px;
   }
 }
 
