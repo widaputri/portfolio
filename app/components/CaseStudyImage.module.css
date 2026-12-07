@@ -1,0 +1,180 @@
+.viewer {
+  position: relative;
+  width: 100%;
+}
+
+.expandButton,
+.control {
+  display: inline-grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  border: 1px solid #dedede;
+  border-radius: 4px;
+  background: #fff;
+  color: #222;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.expandButton {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 18%);
+}
+
+.expandButton:hover,
+.control:not(:disabled):hover {
+  background: #f1f1f1;
+  border-color: #bdbdbd;
+}
+
+.dialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #151515;
+  color: #fff;
+}
+
+.dialog[open] {
+  display: block;
+}
+
+.dialog::backdrop {
+  background: #151515;
+}
+
+.dialogInner {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+}
+
+.toolbar {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #373737;
+  background: #1c1c1c;
+}
+
+.title {
+  min-width: 0;
+  overflow: hidden;
+  color: #ededed;
+  font-size: 14px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.controls {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.control {
+  border-color: #484848;
+  background: #292929;
+  color: #fff;
+}
+
+.control:not(:disabled):hover {
+  background: #3c3c3c;
+  border-color: #676767;
+}
+
+.control:disabled {
+  cursor: not-allowed;
+  opacity: 0.38;
+}
+
+.zoomLevel {
+  min-width: 52px;
+  color: #ededed;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.stage {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  overflow: auto;
+  overscroll-behavior: contain;
+  place-items: center;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+.stage img {
+  display: block;
+  max-width: none;
+  height: auto;
+  margin: auto;
+  user-select: none;
+}
+
+.expandButton:focus-visible,
+.control:focus-visible,
+.stage:focus-visible {
+  outline: 3px solid #ff6b22;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .expandButton {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .toolbar {
+    min-height: 104px;
+    align-items: stretch;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 12px 12px;
+  }
+
+  .title {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .controls {
+    width: 100%;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .control {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .expandButton,
+  .control {
+    transition: none;
+  }
+}

@@ -57,7 +57,7 @@ export default function Header() {
     <aside className="portfolio-rail flex flex-col justify-between">
       <div>
         <div className="flex items-start justify-between gap-4">
-        <Link href="#top" className="flex items-center gap-5" onClick={() => setOpen(false)}>
+        <Link href="/#top" className="flex items-center gap-5" onClick={() => setOpen(false)}>
           <Image src="/figma-assets/portfolio-mark.svg" alt="" width={80} height={80} className="h-20 w-20 max-[900px]:h-10 max-[900px]:w-10" />
           <span className="mono-font text-4xl leading-[.9] max-[900px]:text-xl">Wida<br />Putri</span>
         </Link>
@@ -78,7 +78,7 @@ export default function Header() {
         </div>
         <div className={`${open ? 'block' : 'hidden'} mt-10 border-t border-[#d9d9d9] pt-8 min-[901px]:block`}>
           <nav className="mono-font flex flex-col gap-0 text-xl leading-[2] text-[#201e3e]">
-            {([['CASE STUDIES', '#works'], ['RESUME', '#resume'], ['EDUCATION', '#education']] as const).map(([label, href], index) => (
+            {([['CASE STUDIES', '/#works'], ['RESUME', '/#resume'], ['EDUCATION', '/#education']] as const).map(([label, href], index) => (
               <Link key={label} href={href} onClick={() => setOpen(false)} className="transition-opacity hover:opacity-50">
                 {index + 1}. {label}
               </Link>

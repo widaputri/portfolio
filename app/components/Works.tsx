@@ -9,8 +9,9 @@ const projects: WorkItem[] = [
     subtitle: 'SPUN | INTERNSHIP',
     description: 'Transforming a tedious, one-by-one upload process into a seamless, AI-classified drag-and-drop workflow to drastically reduce visa application time.',
     thumbnail: '/figma-assets/raw-3.png',
-    link: 'https://medium.com/@widaputri/spun-smart-upload-case-study-7ae3eea5ef5f',
+    link: '/work/spun-smart-upload',
     accent: '#f552a6',
+    cta: 'Read case study →',
   },
   {
     title: 'Building an Internal Tool 0→1 that reduced TaT by 30%',

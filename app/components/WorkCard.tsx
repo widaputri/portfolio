@@ -25,6 +25,7 @@ interface WorkCardProps {
 export default function WorkCard({ work, onVideo }: WorkCardProps) {
   const imageRef = useRef<HTMLImageElement>(null);
   const isInteractive = Boolean(work.link || work.video);
+  const isExternal = work.link?.startsWith('http') ?? false;
 
   const visual = (
     <div className={`screenshot-window w-full rounded-[9.333px] ${work.scroll ? 'scrollable' : ''}`} style={{ backgroundColor: work.accent, ['--scroll-distance' as string]: '-54%' }}>
@@ -57,7 +58,7 @@ export default function WorkCard({ work, onVideo }: WorkCardProps) {
             {visual}
           </button>
         ) : (
-          <Link href={work.link!} target="_blank" rel="noreferrer" className="block">{visual}</Link>
+          <Link href={work.link!} target={isExternal ? '_blank' : undefined} rel={isExternal ? 'noreferrer' : undefined} className="block">{visual}</Link>
         )
       ) : visual}
       <div className="flex min-w-0 flex-col justify-between">
@@ -67,7 +68,7 @@ export default function WorkCard({ work, onVideo }: WorkCardProps) {
           <p className="design-font text-2xl leading-[1.2]">{work.description}</p>
         </div>
         {work.link && (
-          <Link href={work.link} target="_blank" rel="noreferrer" className="mono-font text-2xl underline">
+          <Link href={work.link} target={isExternal ? '_blank' : undefined} rel={isExternal ? 'noreferrer' : undefined} className="mono-font text-2xl underline">
             {work.cta ?? 'Full case study →'}
           </Link>
         )}
