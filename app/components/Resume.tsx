@@ -80,7 +80,7 @@ export default function Resume() {
         <div className="resume-entry resume-entry--education mt-8">
           <div className="resume-meta relative flex flex-col gap-5">
             <Image src="/figma-assets/raw-17.png" alt="" width={180} height={78} className="h-[78px] w-[180px] object-contain object-left" />
-            <p className="mono-font text-2xl">Aug 2023 – Jan 2027 (exp)</p>
+            <p className="mono-font text-2xl">Aug 2023 – 2027 (exp)</p>
           </div>
           <div className="resume-copy flex flex-col gap-6"><h3 className="mono-font text-[32px] leading-none">Bachelor’s Degree in Computer Science</h3><p className="mono-font text-xl text-[#8f8f8f] underline">Universitas Indonesia</p><p className="design-font text-2xl leading-[1.2]"><strong>Relevant Coursework</strong>: Human-Computer Interaction, Software Engineering, Digital Product Management, Data Science &amp; AI, Database Systems, Analysis of Algorithms, Technopreneurship, Digital Product Marketing, Research Methodology and Scientific Writing</p></div>
         </div>
